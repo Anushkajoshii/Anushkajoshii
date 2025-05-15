@@ -26,7 +26,7 @@ I'm a passionate developer with a keen interest in **web development**, **machin
 
 - 📊 **Kaggle:** I’ve participated in multiple ML competitions including Titanic, House Prices, and Apple Financials EDA.  
   My expertise lies in data preprocessing, feature engineering, and model evaluation using Scikit-learn and Pandas.  
-  👉 [View My Kaggle Profile](https://www.kaggle.com/anushkajoshii) *(Add actual link if available)*
+  👉 [View My Kaggle Profile](https://www.kaggle.com/anushkajoshii) 
 
 ## 📈 GitHub Stats
 
