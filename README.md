@@ -42,7 +42,7 @@ I'm a passionate developer with a keen interest in **web development**, **machin
   <a href="https://www.linkedin.com/in/joshi-anushka/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://anushkaj0shi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1DA1F2?style=for-the-badge&logo=website&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.kaggle.com/anushkajoshii"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://medium.com/@anushkajoshi020503"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://medium.com/@anushkaj0shi"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Anushkajoshii&style=flat-square&color=blue)
