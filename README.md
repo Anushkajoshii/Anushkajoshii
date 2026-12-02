@@ -1,48 +1,31 @@
-# Hi there, I'm Anushka Joshii! 👋
+### Hi, I'm Anushka 👋
 
-## 🚀 About Me
+AI / ML engineer from Indore, India. I build AI and ML products end to end: the data, the model, the tests, and a live app you can try.
 
-I'm a passionate developer with a keen interest in **web development**, **machine learning**, and **open-source contributions**. I love exploring new technologies and continuously improving my skills.
+**Open to AI engineer, ML engineer and data scientist roles.** [anushkajoshi020503@gmail.com](mailto:anushkajoshi020503@gmail.com)
 
-- 🌱 I’m currently learning **machine learning** and **data science**.
-- 👯 I’m looking to collaborate on **open-source projects**.
-- 💬 Ask me about **web development**, **machine learning**, or **anything tech-related**.
-- 📫 Reach me at: [anushkajoshi020503@gmail.com](mailto:anushkajoshi020503@gmail.com)
-- 😄 Pronouns: She/Her  
-- ⚡ Fun fact: I love travelling and photography.
+---
 
-## 🛠️ Skills
+#### What I've built recently
 
-- **Languages:** Python, JavaScript, C, C++, HTML, CSS  
-- **Frameworks & Libraries:** React, Node.js, Express, Flask, Django, OpenCV, Scikit-learn, NumPy, Pandas, TensorFlow, PyTorch  
-- **Tools & Platforms:** Git, Docker, Kubernetes, Streamlit, FAST API  
-- **Databases:** MongoDB, PostgreSQL, SQL  
-- **Domains:** Machine Learning, Artificial Intelligence, Computer Vision
+| Project | What it does | Built with | |
+|---|---|---|---|
+| **[PaperTrail](https://github.com/Anushkajoshii/PaperTrail)** | Fact-checks Indian finance influencers in English, Hindi and Hinglish, giving each claim a verdict with its sources, plus SEBI red flags | LangGraph · FastAPI · React · AWS Lambda, SQS, DynamoDB · Terraform | [Live](https://w5fnwkmfr6.execute-api.ap-southeast-2.amazonaws.com) |
+| **[ShotSpot](https://github.com/Anushkajoshii/shotspot)** | Upload a photo or film frame and find the real place it was shot, and what was filmed there | PyTorch · DINOv2 · FAISS · FastAPI · Next.js · Supabase | [Live](https://shotspot-by-aj.vercel.app) |
+| **[Breathe Check](https://github.com/Anushkajoshii/breathe-check)** | Tomorrow's cleanest hours to be outside in 20 Indian cities, and a test of whether Delhi's pollution rules worked | LightGBM · dbt · DuckDB · GitHub Actions · React | [Live](https://breathecheck-aj.vercel.app) · [Report](https://anushkajoshii.github.io/breathe-check/) |
 
-## 🧠 Learning In Public
+Each project's README includes how I tested it, what the numbers mean, and where it still falls short.
 
-- ✍️ **Medium Blogs:** I write beginner-friendly blogs on machine learning topics like supervised learning, classification, and model evaluation with Python-based examples.  
-  👉 [Visit My Medium](https://medium.com/@anushkajoshi020503)
+#### Earlier work
+- **[CodePilot](https://github.com/Anushkajoshii/CodePilot):** three LangGraph agents that turn a one-line idea into a small web app
+- **[Invoice extraction](https://github.com/Anushkajoshii/Intelligent-Invoice-Data-Extraction-Modeling):** OCR + LLM pipeline that turns invoice PDFs into clean data
+- **[BigMoneyEnergy](https://github.com/Anushkajoshii/BigMoneyEnergy):** Monte Carlo simulator for "can I afford this?"
 
-- 📊 **Kaggle:** I’ve participated in multiple ML competitions including Titanic, House Prices, and Apple Financials EDA.  
-  My expertise lies in data preprocessing, feature engineering, and model evaluation using Scikit-learn and Pandas.  
-  👉 [View My Kaggle Profile](https://www.kaggle.com/anushkajoshii) 
+Before this, I was a Customer Solutions Engineer intern at **Mailmodo**, building API and webhook integrations for client teams.
 
-## 📈 GitHub Stats
+#### Tools I use most
+Python · SQL · TypeScript · PyTorch · scikit-learn · LightGBM · LangGraph · FastAPI · React / Next.js · Docker · GitHub Actions · AWS · Terraform · PostgreSQL
 
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Anushkajoshii&show_icons=true&theme=radical" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anushkajoshii&layout=compact&theme=radical" />
-</div>
+---
 
-## 🔗 Connect with Me
-
-<p align="center">
-  <a href="mailto:anushkajoshi020503@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/joshi-anushka/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://anushkaj0shi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1DA1F2?style=for-the-badge&logo=website&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.kaggle.com/anushkajoshii"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-  <a href="https://medium.com/@anushkaj0shi"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-</p>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Anushkajoshii&style=flat-square&color=blue)
+[Portfolio](https://anushkajoshi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/joshi-anushka/) · [Medium](https://medium.com/@anushkaj0shi) · [Kaggle](https://www.kaggle.com/anushkajoshii)
